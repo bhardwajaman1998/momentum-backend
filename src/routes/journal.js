@@ -93,4 +93,4 @@ router.get('/', authenticate, async (req, res) => {
   res.json(entries);
 });
 
-export default rout
+export default router
